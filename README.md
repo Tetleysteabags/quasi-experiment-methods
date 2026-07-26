@@ -2,7 +2,7 @@
 
 **Companion code for the Medium article: _Measuring Marketing Impact Without a Perfect Control Market_**
 
-This repo walks through three Bayesian causal inference methods applied to synthetic mobile app marketing data. Each notebook is self-contained and designed to be read alongside the article.
+This repo walks through three Bayesian causal inference methods applied to synthetic mobile app marketing data. Each notebook is self-contained and designed to be read alongside the article. Each method is benchmarked against a classical baseline (OLS, SARIMAX) and validated with the standard robustness checks for its design — placebo tests and permutation p-values for Synthetic Control, a parallel-trends check for DiD (see Notebooks below for the full breakdown).
 
 ---
 
